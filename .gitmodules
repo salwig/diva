@@ -1,0 +1,6 @@
+[submodule "diva/extern/dinov3"]
+	path = diva/extern/dinov3
+	url = https://github.com/facebookresearch/dinov3.git
+[submodule "diva/extern/gssl"]
+	path = diva/extern/gssl
+	url = https://github.com/fbmix/gssl.git
